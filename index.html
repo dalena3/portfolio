@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dalena Nguyen — Digital Product designer</title>
+  <meta name="description"
+    content="Dalena Nguyen - a digital product designer in Vancouver, BC. A small portfolio with one case study.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@400;500&display=swap"
+    rel="stylesheet"> -->
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html" aria-label="Dalena Nguyen, home">Dalena Nguyen</a>
+      <nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="about.html">About</a></li>
+          <li><a href="work.html">Work</a></li>
+
+          <li><a href="about.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Digital Product Designer · Vancouver, BC</p>
+          <div class="title-lockup">
+
+            <h1>Dalena<br>Nguyen</h1>
+          </div>
+          <p class="lede">I design digital products with a path that is easy to follow.
+          </p>
+          <div class="actions">
+            <a class="button" href="work.html">Projects <span aria-hidden="true">→</span></a>
+            <!-- <a class="text-link" href="about.html">About me</a> -->
+          </div>
+        </div>
+
+        <div class="stage" id="stage">
+          <span class="orb orb-a" aria-hidden="true"></span>
+          <span class="orb orb-b" aria-hidden="true"></span>
+          <span class="orb orb-c" aria-hidden="true"></span>
+
+          <div class="tilt-wrap">
+            <a class="tilt-card">
+              <span class="tilt-shot">
+                <img src="images/me-pixel.png" alt="Photo of Dalena Nguyen" width="680" height="460">
+              </span>
+              <span class="tilt-caption">Welcome to my Portfolio</span>
+              <span class="tilt-glare" aria-hidden="true"></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <div class="wrap">
+
+        <h2>Selected work</h2>
+
+
+        <a class="project-row" href="project.html">
+          <span class="project-index">01</span>
+          <span>
+            <span class="project-title">Assistive Devices website</span>
+            <span class="project-dek">A website for 3D-printable assistive devices.</span>
+          </span>
+          <span class="project-meta">
+            <span>Design project</span>
+            <span>2026</span>
+            <span>Figma, HTML, CSS</span>
+          </span>
+          <span class="project-go">Read the case study →</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-name">Dalena Nguyen</p>
+        <p class="footer-role">Digital Product Designer in Vancouver, BC</p>
+      </div>
+      <ul class="footer-nav">
+        <li><a href="work.html">Work</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="about.html#contact">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+
+  
+  <script>
+
+    (function () {
+      var stage = document.getElementById('stage');
+      var card = stage && stage.querySelector('.tilt-card');
+      if (!card || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+      stage.addEventListener('pointermove', function (e) {
+        var r = stage.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width;
+        var y = (e.clientY - r.top) / r.height;
+        card.classList.add('is-moving');
+        card.style.setProperty('--ry', ((x - 0.5) * 20) + 'deg');
+        card.style.setProperty('--rx', ((0.5 - y) * 20) + 'deg');
+        card.style.setProperty('--mx', (x * 100) + '%');
+        card.style.setProperty('--my', (y * 100) + '%');
+      });
+
+      stage.addEventListener('pointerleave', function () {
+        card.classList.remove('is-moving');
+        card.style.setProperty('--rx', '0deg');
+        card.style.setProperty('--ry', '0deg');
+      });
+    })();
+  </script>
+</body>
+
+</html>
