@@ -17,63 +17,62 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="logo" href="index.html" aria-label="Dalena Nguyen, home">Dalena Nguyen</a>
-      <nav aria-label="Primary">
-        <ul class="nav-list">
-          <li><a href="about.html" aria-current="page">About</a></li>
-          <li><a href="work.html">Work</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
   <main id="main" class="about-page">
-    <div class="wrap">
+    <div class="page">
 
+      <!-- Top row: back link + label on the left, nav pill on the right -->
+      <header class="page-top">
+        <div>
+          <a class="back-link" href="index.html"><span aria-hidden="true">←</span> Back to home</a>
+          <h1 class="page-label">About me</h1>
+        </div>
+        <nav class="pill-nav" aria-label="Primary">
+          <ul>
+            <li><a href="index.html#work">work</a></li>
+            <li><a href="about.html" aria-current="page">about</a></li>
+            <li><a href="#contact">contact</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <!-- Intro + picture collage -->
       <section class="about-intro">
-        <p class="eyebrow">About me</p>
-        <h1>I design, build and test ideas.</h1> <!-- placeholder headline: swap in your own line -->
-        <p>I'm Dalena Nguyen, a student at SIAT at Simon Fraser University in Vancouver. I like to design, build and
-          test ideas quickly rather than just talking about them.</p>
+        <p class="kicker">I design, build, and test ideas.</p>
+        <p class="bio">I am a SIAT student passionate about digital product design, UX/UI, and creating intuitive,
+          user-friendly experiences through the intersection of design and technology.</p>
+
+        <!-- When you have a collage, replace the box below with:
+             <img class="collage" src="images/collage.jpg" alt="Describe the collage" width="1030" height="295"> -->
+        <img class="collage" src="images/me.png" alt="A picture of me" width="1030" height="295">
+
       </section>
 
-      <figure class="about-photo">
-        <!-- When you have an image, replace the placeholder div with:
-        <img src="images/about.jpg" alt="Describe the image" width="1080" height="560"> -->
-        <div class="photo-placeholder" role="img" aria-label="Image placeholder">Image placeholder</div>
-        <figcaption>Photos coming soon :)</figcaption>
-      </figure>
-
-      <section class="journey">
-        <h2>Journey</h2>
-        <ul class="journey-list">
+      <!-- Experience: copy a <li> to add a row.  -->
+      <section class="section">
+        <h2 class="section-label">Experience</h2>
+        <ul class="exp-list">
           <li>
-            <span class="journey-role">Interactive Arts &amp; Technology (SIAT)</span>
-            <span class="journey-place">Simon Fraser University</span>
-            <span class="journey-year">2025 – 2029</span>
+            <span>Interactive Arts &amp; Technology (SIAT)</span>
+            <span class="place">Simon Fraser University</span>
+            <span class="year">2025 – 2029</span>
           </li>
           <li class="is-placeholder">
-            <span class="journey-role">Role title</span>
-            <span class="journey-place">Company or organization</span>
-            <span class="journey-year">Year</span>
+            <span>Design Coordinator</span>
+            <span class="place">Robot Soccer Club</span>
+            <span class="year">2026 - Ongoing</span>
           </li>
-          <li class="is-placeholder">
-            <span class="journey-role">Role title</span>
-            <span class="journey-place">Company or organization</span>
-            <span class="journey-year">Year</span>
-          </li>
+
+
         </ul>
       </section>
 
-      <section class="about-contact" id="contact">
-        <h2>Let's chat?</h2>
+      <!-- Let's chat -->
+      <section class="section" id="contact">
+        <h2 class="section-label">Let's chat</h2>
 
         <div class="chat-card">
           <div class="chat-row">
-            <!-- To use a photo: <img class="chat-avatar" src="images/avatar.jpg" alt=""> -->
+            <!-- To use a photo instead: <img class="chat-avatar" src="images/avatar.jpg" alt=""> -->
             <span class="chat-avatar" aria-hidden="true"></span>
             <p class="bubble">Want to work together? Just want to chat?</p>
           </div>
@@ -90,33 +89,28 @@
           </div>
         </div>
 
-        <dl class="contact-rows">
-          <div>
-            <dt>Mail</dt>
-            <dd><a href="mailto:ndalena71@gmail.com">ndalena71@gmail.com</a></dd>
-          </div>
-          <div>
-            <dt>Socials</dt>
-            <dd><a href="https://www.linkedin.com/in/dalena-nguyen-54661b36a/" target="_blank"
-                rel="noopener">LinkedIn</a></dd>
-          </div>
-        </dl>
+        <ul class="info-rows">
+          <li><span>Mail</span><a href="mailto:ndalena71@gmail.com">ndalena71@gmail.com</a></li>
+          <li><span>Linkedin</span><a href="https://www.linkedin.com/in/dalena-nguyen-54661b36a/" target="_blank"
+              rel="noopener">linkedin.com/in/dalena-nguyen</a></li>
+          <li><span>Resume</span><a href="files/Dalena-Nguyen-Resume.pdf" target="_blank" rel="noopener">View PDF</a>
+          </li>
+        </ul>
       </section>
 
     </div>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <div>
-        <p class="footer-name">Dalena Nguyen</p>
-        <p class="footer-role">Product designer in Vancouver, BC</p>
-      </div>
-      <ul class="footer-nav">
-        <li><a href="work.html">Work</a></li>
-        <li><a href="about.html" aria-current="page">About</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+    <div class="page footer-inner">
+      <p class="footer-name">Dalena Nguyen</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <ul>
+          <li><a href="index.html#work">Work</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
     </div>
   </footer>
 </body>

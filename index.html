@@ -4,135 +4,178 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dalena Nguyen — Digital Product designer</title>
+  <title>Dalena Nguyen — Designing for tools</title>
   <meta name="description"
-    content="Dalena Nguyen - a digital product designer in Vancouver, BC. A small portfolio with one case study.">
+    content="Dalena Nguyen, a design student at SIAT, SFU in Vancouver. Selected work and case studies.">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <!-- <link
-    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@400;500&display=swap"
-    rel="stylesheet"> -->
-
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#work">Skip to work</a>
 
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="logo" href="index.html" aria-label="Dalena Nguyen, home">Dalena Nguyen</a>
-      <nav aria-label="Primary">
-        <ul class="nav-list">
+  <main class="home-page">
+
+    <!-- Name, intro and contact links -->
+    <header class="home-top">
+      <div>
+        <h1 class="name">Dalena Nguyen <span>Digital product designer</span></h1>
+        <p class="bio">I like to design, build and test ideas quickly rather than just talking about them.</p>
+      </div>
+      <nav class="top-links" aria-label="Contact links">
+        <a href="files/Dalena-Nguyen-Resume.pdf" target="_blank" rel="noopener">resume</a>
+        <a href="mailto:ndalena71@gmail.com">email</a>
+        <a href="https://www.linkedin.com/in/dalena-nguyen-54661b36a/" target="_blank" rel="noopener">linkedin</a>
+      </nav>
+    </header>
+
+    <!-- Nav pill + the moving row of project cards -->
+    <section class="work-strip" id="work" aria-label="Selected work">
+      <nav class="pill-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#work" aria-current="page">Work</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="work.html">Work</a></li>
-
           <li><a href="about.html#contact">Contact</a></li>
         </ul>
       </nav>
-    </div>
-  </header>
 
-  <main id="main">
-    <section class="hero">
-      <div class="wrap hero-grid">
-        <div>
-          <p class="eyebrow">Digital Product Designer · Vancouver, BC</p>
-          <div class="title-lockup">
+      <div class="carousel" id="carousel">
+        <div class="carousel-track">
+          <div class="carousel-set">
 
-            <h1>Dalena<br>Nguyen</h1>
-          </div>
-          <p class="lede">I design digital products with a path that is easy to follow.
-          </p>
-          <div class="actions">
-            <a class="button" href="work.html">Projects <span aria-hidden="true">→</span></a>
-            <!-- <a class="text-link" href="about.html">About me</a> -->
-          </div>
-        </div>
-
-        <div class="stage" id="stage">
-          <span class="orb orb-a" aria-hidden="true"></span>
-          <span class="orb orb-b" aria-hidden="true"></span>
-          <span class="orb orb-c" aria-hidden="true"></span>
-
-          <div class="tilt-wrap">
-            <a class="tilt-card">
-              <span class="tilt-shot">
-                <img src="images/me-pixel.png" alt="Photo of Dalena Nguyen" width="680" height="460">
-              </span>
-              <span class="tilt-caption">Welcome to my Portfolio</span>
-              <span class="tilt-glare" aria-hidden="true"></span>
+            <!-- One card per project. To add a project, copy a whole <a class="card"> block.
+                 Change href to the new case study, the image, and the label -->
+            <a class="card" href="project.html" aria-label="View the Assistive Devices case study">
+              <img src="images/Homepage.png" alt="" draggable="false">
+              <span class="card-label"><span>Assistive Devices Website</span><span aria-hidden="true">→</span></span>
             </a>
+            <a class="card" href=".html" aria-label="wip">
+              <img src="images/.png" alt="" draggable="false">
+              <span class="card-label"><span>WIP</span><span aria-hidden="true">→</span></span>
+            </a>
+            <a class="card" href=".html" aria-label="wip">
+              <img src="images/.png" alt="" draggable="false">
+              <span class="card-label"><span>WIP</span><span aria-hidden="true">→</span></span>
+            </a>
+            <a class="card" href=".html" aria-label="wip">
+              <img src=".png" alt="" draggable="false">
+              <span class="card-label"><span>WIP</span><span aria-hidden="true">→</span></span>
+            </a>
+
           </div>
         </div>
-      </div>
-    </section>
-
-    <section class="work" id="work">
-      <div class="wrap">
-
-        <h2>Selected work</h2>
-
-
-        <a class="project-row" href="project.html">
-          <span class="project-index">01</span>
-          <span>
-            <span class="project-title">Assistive Devices website</span>
-            <span class="project-dek">A website for 3D-printable assistive devices.</span>
-          </span>
-          <span class="project-meta">
-            <span>Design project</span>
-            <span>2026</span>
-            <span>Figma, HTML, CSS</span>
-          </span>
-          <span class="project-go">Read the case study →</span>
-        </a>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <div>
-        <p class="footer-name">Dalena Nguyen</p>
-        <p class="footer-role">Digital Product Designer in Vancouver, BC</p>
-      </div>
-      <ul class="footer-nav">
-        <li><a href="work.html">Work</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="about.html#contact">Contact</a></li>
-      </ul>
-    </div>
-  </footer>
-
-
-  
   <script>
+    /* ------------------------------------------------------------------
+       Moving project row
+       The look (sizes, colours, hover) is all in styles.css.
+       This script only does the movement: it slowly scrolls the row,
+       loops it forever, and lets people scroll or drag it themselves.
+       ------------------------------------------------------------------ */
+
+    // SETTING: how fast the row drifts, in pixels per second.
+    // Bigger = faster. Use 0 to stop the automatic movement.
+    var SPEED = 40;
 
     (function () {
-      var stage = document.getElementById('stage');
-      var card = stage && stage.querySelector('.tilt-card');
-      if (!card || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var scroller = document.getElementById('carousel');
+      var track = scroller.querySelector('.carousel-track');
+      var firstSet = track.querySelector('.carousel-set');
 
-      stage.addEventListener('pointermove', function (e) {
-        var r = stage.getBoundingClientRect();
-        var x = (e.clientX - r.left) / r.width;
-        var y = (e.clientY - r.top) / r.height;
-        card.classList.add('is-moving');
-        card.style.setProperty('--ry', ((x - 0.5) * 20) + 'deg');
-        card.style.setProperty('--rx', ((0.5 - y) * 20) + 'deg');
-        card.style.setProperty('--mx', (x * 100) + '%');
-        card.style.setProperty('--my', (y * 100) + '%');
+      // People who turn off animations in their system settings get no auto-movement
+      var autoMove = SPEED > 0 && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      var setWidth = firstSet.offsetWidth;
+      if (!setWidth) return;
+
+      // 1. Make copies of the cards so the loop never runs out (even on huge screens)
+      var copies = Math.ceil(Math.max(window.screen.width, window.innerWidth) / setWidth) + 2;
+      for (var i = 0; i < copies; i++) {
+        var copy = firstSet.cloneNode(true);
+        copy.setAttribute('aria-hidden', 'true');                       // screen readers skip copies
+        copy.querySelectorAll('a').forEach(function (a) {a.tabIndex = -1;});
+        track.appendChild(copy);
+      }
+
+      // 2. Start on the second set so you can scroll left AND right
+      scroller.scrollLeft = setWidth;
+      var position = setWidth;
+
+      // 3. Pause the movement while someone is interacting with the row
+      var hovering = false, focused = false, touching = false, dragging = false;
+      var touchTimer, wasPaused = false, lastTime = null;
+
+      function paused() {return hovering || focused || touching || dragging;}
+
+      function step(time) {
+        var width = firstSet.offsetWidth;
+        var seconds = lastTime === null ? 0 : Math.min((time - lastTime) / 1000, 0.1);
+        lastTime = time;
+
+        if (autoMove && !paused()) {
+          if (wasPaused) {position = scroller.scrollLeft; wasPaused = false;}  // carry on from where the user left it
+          position += SPEED * seconds;
+          if (position >= 2 * width) position -= width;                          // jump back one set: looks seamless
+          scroller.scrollLeft = position;
+        } else {
+          wasPaused = true;
+        }
+        requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+
+      // Keep the loop seamless when someone scrolls by hand
+      scroller.addEventListener('scroll', function () {
+        var width = firstSet.offsetWidth, x = scroller.scrollLeft;
+        if (x >= 2 * width) scroller.scrollLeft = x - width;
+        else if (x <= 0) scroller.scrollLeft = x + width;
       });
 
-      stage.addEventListener('pointerleave', function () {
-        card.classList.remove('is-moving');
-        card.style.setProperty('--rx', '0deg');
-        card.style.setProperty('--ry', '0deg');
+      // Pause on mouse hover, keyboard focus and touch
+      scroller.addEventListener('pointerenter', function (e) {if (e.pointerType === 'mouse') hovering = true;});
+      scroller.addEventListener('pointerleave', function (e) {if (e.pointerType === 'mouse') hovering = false;});
+      scroller.addEventListener('focusin', function () {focused = true;});
+      scroller.addEventListener('focusout', function () {focused = false;});
+      scroller.addEventListener('touchstart', function () {touching = true; clearTimeout(touchTimer);}, {passive: true});
+      scroller.addEventListener('touchend', function () {
+        clearTimeout(touchTimer);
+        touchTimer = setTimeout(function () {touching = false;}, 2500);   // resume 2.5s after the last touch
+      }, {passive: true});
+
+      // 4. Click and drag with a mouse
+      var mouseDown = false, moved = false, startX = 0, startScroll = 0;
+
+      scroller.addEventListener('pointerdown', function (e) {
+        if (e.pointerType !== 'mouse') return;
+        mouseDown = true; moved = false;
+        startX = e.clientX; startScroll = scroller.scrollLeft;
       });
+      window.addEventListener('pointermove', function (e) {
+        if (!mouseDown) return;
+        var distance = e.clientX - startX;
+        if (Math.abs(distance) > 5) {
+          moved = true; dragging = true;
+          scroller.classList.add('is-dragging');
+        }
+        if (moved) scroller.scrollLeft = startScroll - distance;
+      });
+      window.addEventListener('pointerup', function () {
+        mouseDown = false; dragging = false;
+        scroller.classList.remove('is-dragging');
+      });
+
+      // A drag shouldn't count as a click on a card
+      scroller.addEventListener('click', function (e) {
+        if (moved) {e.preventDefault(); e.stopPropagation(); moved = false;}
+      }, true);
+      scroller.addEventListener('dragstart', function (e) {e.preventDefault();});
     })();
   </script>
 </body>
